@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Selectors
+
+    </title>
+    <style>
+        button:hover {
+            background-color: lightblue;
+            color: white;
+        }
+
+        p:first-child{
+            color: red;
+        }
+        input:checked {
+            outline: 5px solid red;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h3>Interactive Pseudo Selector</h3>
+        <button>Please mouse on me</button>
+    </div>
+    
+    <div>
+        <h3>Structural Pseudo Selector</h3>
+        <p>This is the first paragraph.</p>
+        <p>This is the second paragraph.</p>
+    </div>
+
+    <div>
+        <h3>Form Pseudo Selector</h3>
+        Agree to terms <input type="checkbox">
+    </div>
+</body>
+</html>
